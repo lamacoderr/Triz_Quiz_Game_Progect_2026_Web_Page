@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TrizQuiz — C++ Project</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+ 
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background: #0f1117;
+  color: #e8e6e0;
+  min-height: 100vh;
+}
+ 
+a { text-decoration: none; color: inherit; }
+ 
+.back {
+  position: fixed;
+  top: 20px;
+  left: 24px;
+  font-size: 13px;
+  color: #888;
+  letter-spacing: 0.03em;
+  transition: color 0.2s;
+  z-index: 10;
+}
+.back:hover { color: #e8e6e0; }
+ 
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 80px 24px 60px;
+}
+ 
+.hero h1 {
+  font-size: clamp(2.8rem, 7vw, 5rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #e8e6e0;
+  line-height: 1;
+}
+ 
+.hero h1 span { color: #c8502a; }
+ 
+.hero-sub {
+  margin-top: 18px;
+  display: inline-flex;
+  gap: 0;
+  border: 1px solid #2a2a2a;
+  border-radius: 40px;
+  overflow: hidden;
+  font-size: 13px;
+}
+ 
+.hero-sub span {
+  padding: 8px 20px;
+  border-right: 1px solid #2a2a2a;
+  color: #888;
+}
+.hero-sub span:last-child { border-right: none; }
+.hero-sub span b { color: #e8e6e0; font-weight: 500; }
+ 
+.divider {
+  width: 100%;
+  height: 1px;
+  background: #1e1e1e;
+  margin: 0;
+}
+ 
+/* LINKS SECTION */
+.links-section {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+ 
+.card-link {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 24px;
+  background: #14161d;
+  border: 1px solid #222;
+  border-radius: 12px;
+  transition: border-color 0.2s, background 0.2s;
+  cursor: pointer;
+}
+ 
+.card-link:hover {
+  border-color: #c8502a;
+  background: #17191f;
+}
+ 
+.card-link:hover .arrow { color: #c8502a; }
+ 
+.card-icon {
+  font-size: 28px;
+  width: 48px;
+  text-align: center;
+  flex-shrink: 0;
+}
+ 
+.card-text { flex: 1; }
+ 
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: #e8e6e0;
+}
+ 
+.card-desc {
+  font-size: 13px;
+  color: #666;
+  margin-top: 3px;
+}
+ 
+.arrow {
+  font-size: 20px;
+  color: #333;
+  transition: color 0.2s;
+  flex-shrink: 0;
+}
+ 
+/* STATS */
+.stats-section {
+  max-width: 700px;
+  margin: 0 auto 60px;
+  padding: 0 24px;
+}
+ 
+.stats-label {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #444;
+  margin-bottom: 14px;
+}
+ 
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+ 
+@media (max-width: 480px) { .stats-grid { grid-template-columns: repeat(2, 1fr); } }
+ 
+.stat {
+  background: #14161d;
+  border: 1px solid #1e1e1e;
+  border-radius: 10px;
+  padding: 16px;
+}
+ 
+.stat .val {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #e8e6e0;
+}
+ 
+.stat .lbl {
+  font-size: 12px;
+  color: #555;
+  margin-top: 4px;
+}
+ 
+/* FOOTER */
+footer {
+  border-top: 1px solid #1a1a1a;
+  padding: 20px 24px;
+  text-align: center;
+  font-size: 12px;
+  color: #444;
+}
+footer a { color: #666; border-bottom: 1px solid #333; padding-bottom: 1px; }
+footer a:hover { color: #e8e6e0; }
+</style>
+</head>
+<body>
+ 
+<a class="back" href="#">← Capolavori 2025/26</a>
+ 
+<div class="hero">
+  <h1>Triz<span>Quiz</span></h1>
+  <div class="hero-sub">
+    <span><b>Ambito:</b> Scolastico</span>
+    <span><b>Modalità:</b> Singolo</span>
+    <span><b>Linguaggio:</b> C++</span>
+  </div>
+</div>
+ 
+<div class="divider"></div>
+ 
+<div class="links-section">
+ 
+  <a class="card-link" href="https://github.com/lamacoderr/Triz_Quiz_Project_2026/blob/main/Triz_Quiz_Game.cpp" target="_blank">
+    <div class="card-icon">💾</div>
+    <div class="card-text">
+      <div class="card-title">File sorgente</div>
+      <div class="card-desc">Analizza la logica e il codice C++ (.cpp)</div>
+    </div>
+    <div class="arrow">→</div>
+  </a>
+ 
+  <a class="card-link" href="https://github.com/lamacoderr/Triz_Quiz_Project_2026" target="_blank">
+    <div class="card-icon">🔗</div>
+    <div class="card-text">
+      <div class="card-title">GitHub Repository</div>
+      <div class="card-desc">Documentazione e versioning su GitHub</div>
+    </div>
+    <div class="arrow">→</div>
+  </a>
+ 
+ 
+ 
+</div>
+ 
+<div class="stats-section">
+  <div class="stats-label">Parametri di gioco</div>
+  <div class="stats-grid">
+    <div class="stat"><div class="val">100</div><div class="lbl">Max domande</div></div>
+    <div class="stat"><div class="val">10</div><div class="lbl">Per partita</div></div>
+    <div class="stat"><div class="val">30s</div><div class="lbl">Tempo risposta</div></div>
+    <div class="stat"><div class="val">+10</div><div class="lbl">Punti corretta</div></div>
+    <div class="stat"><div class="val">−5</div><div class="lbl">Penalità tempo</div></div>
+    <div class="stat"><div class="val">3</div><div class="lbl">Categorie</div></div>
+  </div>
+</div>
+ 
+<footer>
+  TrizQuiz — Progetto C++ 2026 &nbsp;·&nbsp;
+  <a href="https://github.com/lamacoderr/Triz_Quiz_Project_2026/blob/main/Triz_Quiz_Game.cpp" target="_blank">codice sorgente ↗</a>
+</footer>
+ 
+</body>
+</html>
